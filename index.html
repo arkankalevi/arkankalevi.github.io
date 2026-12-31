@@ -46,6 +46,7 @@ button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
 section.s{padding:96px 0 0}
 h2{font-size:clamp(36px,5vw,64px);line-height:1;letter-spacing:-.03em;font-weight:900}
 .lead{color:var(--grey);margin-top:14px;max-width:36em}
+#film video{display:block;width:100%;height:auto;aspect-ratio:16/9;margin-top:30px;background:#000;border:1px solid var(--line);border-radius:6px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
 #cards{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:22px;perspective:1200px}
 .card{grid-column:span 2;display:flex}
@@ -117,6 +118,11 @@ footer{padding:40px 0;color:#8c8c8c;font-size:15px}
  </div>
 </div>
 </section>
+<section class="s" id="film"><div class="w">
+ <h2>The site in 39 seconds</h2>
+ <p class="lead">A short film of this page and the image generation suite. It has sound.</p>
+ <video controls playsinline preload="none" poster="showreel.jpg" width="1280" height="720" aria-label="Short film about this website and the image generation suite"><source src="showreel.mp4" type="video/mp4"><a href="showreel.mp4">Download the video</a></video>
+</div></section>
 <section class="s" id="projects"><div class="w">
  <h2>Projects</h2>
  <p class="lead">Taken from my GitHub, from coursework to side projects.</p>
