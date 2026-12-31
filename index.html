@@ -252,10 +252,10 @@ function scene3d(){
  function fit(){
   var w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;
   var was=tall;tall=w<700;
-  var t=Math.tan(cam.fov*Math.PI/360),needW=tall?8:17.5,needH=tall?14.8:(w<1100?16:12);
+  var t=Math.tan(cam.fov*Math.PI/360),needW=tall?8:w<1100?23:17.5,needH=tall?14.8:(w<1100?16:12);
   var z=Math.max(needW/2/t/cam.aspect,needH/2/t);cam.position.set(0,0,z);
   /* lift the network above the name and drawing pad on wide screens */
-  G.position.y=tall?-.3:needH>12?3.4:1.5;G.position.x=tall?0:w<1100?-.3:-2.6;cam.updateProjectionMatrix();
+  G.position.y=tall?-.3:needH>12?3.4:1.5;G.position.x=tall?0:w<1100?-3.2:-2.6;cam.updateProjectionMatrix();
   if(was!==tall)ry=tall?0:-.32;
   layout();update();
  }
